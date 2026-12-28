@@ -9,4 +9,4 @@ Run `npm run lint` and `npm run build` before publication.
 `src/App.tsx` holds components and sharing interactions.
 `public/assets/abm-logo.svg` is the refined logo.
 
-Deployment uses the static build in `dist/`. See the repository-root README for GitHub Pages publication instructions. The public content intentionally keeps venture introductions brief.
+Deployment uses the static build in `dist/`. See the repository-root README for GitHub Pages publication instructions.
