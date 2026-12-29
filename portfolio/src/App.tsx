@@ -96,6 +96,7 @@ function tilt(e: PointerEvent<HTMLDivElement>) {
 export default function App() {
   const [sharing, setSharing] = useState(false);
   const [project, setProject] = useState<Project | null>(null);
+  const demoLink = <a className="text-link demo-link" href={lang === 'fr' ? './invoice-demo/?lang=fr' : './invoice-demo/'}>{t.demo} <Icon name="next"/></a>;
   const cvLink = <a className="button secondary" href={t.cvFile} download>{t.cv} <Icon name="download"/></a>;
   return <>
     <a className="skip-link" href="#main">{t.nav.skip}</a>
@@ -110,7 +111,7 @@ export default function App() {
           <p className="hero-name">{profile.name}</p><p className="hero-role">{t.role}</p>
           <h1>{t.headline[0]}<em>{t.headline[1]}</em><span className="accent">{t.headline[2]}</span></h1>
           <p className="hero-intro">{t.intro}</p>
-          <div className="hero-actions"><a className="button primary" href="#contact">{t.cta} <Arrow/></a>{cvLink}</div>
+          <div className="hero-actions"><a className="button primary" href="#contact">{t.cta} <Arrow/></a>{cvLink}{demoLink}</div>
         </div>
         <div className="hero-identity" aria-hidden="true" onPointerMove={tilt} onPointerLeave={e => { e.currentTarget.style.cssText = ''; }}><span className="identity-top">AZIZ / BEN MAHMOUD</span>
           <ScanDemo/><div className="identity-bottom"><span>{t.caption}</span><span>{t.scan.note}</span></div>
@@ -119,7 +120,7 @@ export default function App() {
       </section>
       <section id="services" className="page-section wrap">
         <SectionHeading number="01" label={t.services.label} title={t.services.title}>{t.services.intro}</SectionHeading>
-        <div className="service-list">{t.services.items.map((item, i) => <article key={item.name}><Icon name={serviceIcons[i]}/><div><h3>{item.name}</h3><p>{item.text}</p><span className="tags">{item.tags}</span></div></article>)}</div>
+        <div className="service-list">{t.services.items.map((item, i) => <article key={item.name}><Icon name={serviceIcons[i]}/><div><h3>{item.name}</h3><p>{item.text}</p><span className="tags">{item.tags}</span>{serviceIcons[i] === 'file' && <p className="service-demo">{demoLink}</p>}</div></article>)}</div>
       </section>
       <section id="work" className="page-section wrap">
         <SectionHeading number="02" label={t.cases.label} title={t.cases.title}>{t.cases.intro}</SectionHeading>

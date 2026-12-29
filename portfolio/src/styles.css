@@ -64,3 +64,4 @@
 .wide .project-visual>.lara{width:100%}.scan{translate:0 -6px}.scan-doc{width:150px}.scan li{min-width:140px}.scan .scan-ok{white-space:nowrap;font-size:14px}
 @media(max-width:1000px) and (min-width:701px){.hero{grid-template-columns:1fr}.hero-identity{height:360px}.site-header nav{gap:18px}.brand,.header-share{white-space:nowrap}.header-share{padding:11px 14px}.brand-logo{display:none}}
 @media(max-width:700px){.hero-identity{height:380px}.scan{gap:14px;translate:0 -8px}.scan-doc{width:122px;padding:16px 13px 20px;font-size:12px}.scan li{min-width:0;padding:9px 11px;font-size:14px}.scan .scan-ok{font-size:13px;gap:6px}}
+.hero-actions{flex-wrap:wrap}.demo-link{color:var(--accent);text-decoration:underline;text-underline-offset:5px;font-size:15px}.demo-link .icon,.service-list .demo-link .icon{font-size:1.15em;margin:0;scale:none}.service-list .service-demo{margin:8px 0 0}
