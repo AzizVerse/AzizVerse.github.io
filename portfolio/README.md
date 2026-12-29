@@ -9,4 +9,6 @@ Run `npm run lint` and `npm run build` before publication.
 `src/App.tsx` holds components and sharing interactions.
 `public/assets/abm-logo.svg` is the refined logo.
 
+`src/invoice/` is the invoice check demo at `/invoice-demo/`. It reads PDFs in the browser with fixed rules. `npm run check:invoice` tests the reader; `scripts/make-samples.py` creates the invented invoices.
+
 Deployment uses the static build in `dist/`. See the repository-root README for GitHub Pages publication instructions.

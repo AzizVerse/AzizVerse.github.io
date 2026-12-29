@@ -8,10 +8,12 @@
     "build": "tsc --noEmit && vite build && node scripts/metadata.mjs",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview --host 127.0.0.1",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "check:invoice": "node scripts/check-invoice.mjs"
   },
   "dependencies": {
     "@phosphor-icons/core": "^2.1.1",
+    "pdfjs-dist": "^6.5.438",
     "qrcode": "^1.5.4",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"

@@ -29,8 +29,12 @@ import drop from '@phosphor-icons/core/assets/regular/drop.svg?raw';
 import code from '@phosphor-icons/core/assets/regular/code.svg?raw';
 import work from '@phosphor-icons/core/assets/regular/briefcase.svg?raw';
 import squares from '@phosphor-icons/core/assets/regular/squares-four.svg?raw';
+import warning from '@phosphor-icons/core/assets/regular/warning-circle.svg?raw';
+import wrong from '@phosphor-icons/core/assets/regular/x-circle.svg?raw';
+import skip from '@phosphor-icons/core/assets/regular/minus-circle.svg?raw';
+import upload from '@phosphor-icons/core/assets/regular/upload-simple.svg?raw';
 
-const icons = { up, next, top, download, copy, close, check, play, pause, expand, mail, share, card, linkedin, github, mic, bank, file, robot, plugs, cloud, teach, degree, money, headset, drop, code, work, squares };
+const icons = { up, next, top, download, copy, close, check, play, pause, expand, mail, share, card, linkedin, github, mic, bank, file, robot, plugs, cloud, teach, degree, money, headset, drop, code, work, squares, warning, wrong, skip, upload };
 export type IconName = keyof typeof icons;
 export function Icon({ name }: { name: IconName }) {
   return <span className={`icon icon-${name}`} aria-hidden="true" dangerouslySetInnerHTML={{ __html: icons[name] }}/>;

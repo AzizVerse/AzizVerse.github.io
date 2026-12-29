@@ -1,0 +1,10 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { lang } from '../content';
+import InvoiceDemo from './InvoiceDemo';
+import { text } from './text';
+import '../styles.css';
+import './invoice.css';
+document.documentElement.lang = lang;
+document.title = text.pageTitle;
+createRoot(document.getElementById('root')!).render(<StrictMode><InvoiceDemo/></StrictMode>);

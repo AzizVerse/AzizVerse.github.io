@@ -48,7 +48,7 @@ const en = {
     label: 'Background', title: 'Banking, teaching and engineering.',
     items: [
       { name: 'BTK Bank', role: 'Java Developer Intern', date: 'Feb – Aug 2025', text: 'Built a loan workflow application with role-based routing and audit trails, and added two machine learning models trained on public data: loan approval and risk score.' },
-      { name: 'GOMYCODE', role: 'AI & Web Development Instructor', date: 'Jan 2021 – Jun 2023', text: 'Trained 100+ learners through practical projects, workshops and code reviews.' },
+      { name: 'GOMYCODE', role: 'AI & Web Development Instructor', date: 'Jan 2021 – Aug 2023', text: 'Trained 100+ learners through practical projects, workshops and code reviews.' },
       { name: 'ESPRIT', role: 'Engineering Degree in IT, Finance & AI', date: '2022 – 2025', text: 'Software engineering with a specialization in finance and artificial intelligence.' },
       { name: 'ISET Charguia', role: 'B.Sc. in Computer System Development', date: '2018 – 2022', text: 'Software development, applied programming and computer systems.' }
     ]
@@ -147,7 +147,7 @@ const fr: typeof en = {
     label: 'Parcours', title: 'Banque, enseignement et ingénierie.',
     items: [
       { name: 'BTK Bank', role: 'Développeur Java (stage)', date: 'Févr. – Août 2025', text: 'Application de gestion des prêts avec routage par rôle et historique des actions, et deux modèles de machine learning entraînés sur des données publiques : accord de prêt et score de risque.' },
-      { name: 'GOMYCODE', role: 'Formateur en IA et développement web', date: 'Janv. 2021 – Juin 2023', text: 'Formation de plus de 100 apprenants : projets pratiques, ateliers et revues de code.' },
+      { name: 'GOMYCODE', role: 'Formateur en IA et développement web', date: 'Janv. 2021 – Août 2023', text: 'Formation de plus de 100 apprenants : projets pratiques, ateliers et revues de code.' },
       { name: 'ESPRIT', role: 'Diplôme d’ingénieur en informatique, Finance et IA', date: '2022 – 2025', text: 'Génie logiciel, avec une spécialisation en finance et intelligence artificielle.' },
       { name: 'ISET Charguia', role: 'Licence en développement des systèmes informatiques', date: '2018 – 2022', text: 'Développement logiciel, programmation appliquée et systèmes informatiques.' }
     ]
