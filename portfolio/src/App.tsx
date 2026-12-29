@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode } from 'react';
 import { profile, lang, t, type Project } from './content';
 import { Icon, type IconName } from './icons';
+import { ThemeToggle } from './theme';
 import { Clip, LaraDemo, ScanDemo } from './demos';
 
 // In the order of the lists in content.ts
@@ -102,7 +103,7 @@ export default function App() {
     <a className="skip-link" href="#main">{t.nav.skip}</a>
     <header className="site-header wrap"><a className="brand" href="#home" aria-label={profile.brand}><img className="brand-logo" src="./assets/abm-logo.svg" alt="" width="60" height="30"/>{profile.brand}<span className="brand-dot">.</span></a>
       <nav aria-label="Main"><a href="#services">{t.nav.services}</a><a href="#work">{t.nav.work}</a><a href="#projects">{t.nav.projects}</a><a href="#about">{t.nav.about}</a><a href="#contact">{t.nav.contact}</a></nav>
-      <div className="header-actions"><a className="lang-link" href={lang === 'fr' ? './' : './?lang=fr'} hrefLang={lang === 'fr' ? 'en' : 'fr'} lang={lang === 'fr' ? 'en' : 'fr'}>{lang === 'fr' ? 'English' : 'Français'}</a>
+      <div className="header-actions"><ThemeToggle/><a className="lang-link" href={lang === 'fr' ? './' : './?lang=fr'} hrefLang={lang === 'fr' ? 'en' : 'fr'} lang={lang === 'fr' ? 'en' : 'fr'}>{lang === 'fr' ? 'English' : 'Français'}</a>
         <button className="header-share" onClick={() => setSharing(true)}>{t.nav.share} <Icon name="share"/></button></div>
     </header>
     <main id="main">

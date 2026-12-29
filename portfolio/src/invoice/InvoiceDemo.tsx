@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type DragEvent } from 'react';
 import { lang, profile } from '../content';
 import { Icon, type IconName } from '../icons';
+import { ThemeToggle } from '../theme';
 import { analyse, type Check, type FieldName, type Result } from './engine.ts';
 import { readPdf, type Failure, type Read } from './read.ts';
 import { known, payments, samples } from './samples.ts';
@@ -73,7 +74,7 @@ export default function InvoiceDemo() {
   return <div className="inv" onDragOver={e => { e.preventDefault(); setDragging(true); }} onDragLeave={e => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDragging(false); }} onDrop={drop}>
     <a className="skip-link" href="#demo">{t.skip}</a>
     <header className="site-header wrap"><a className="brand" href={lang === 'fr' ? '../?lang=fr' : '../'} aria-label={t.back}><img className="brand-logo" src="../assets/abm-logo.svg" alt="" width="60" height="30"/>{profile.brand}<span className="brand-dot">.</span></a>
-      <a className="lang-link" href={lang === 'fr' ? './' : './?lang=fr'} hrefLang={lang === 'fr' ? 'en' : 'fr'} lang={lang === 'fr' ? 'en' : 'fr'}>{lang === 'fr' ? 'English' : 'Français'}</a></header>
+      <div className="header-actions"><ThemeToggle/><a className="lang-link" href={lang === 'fr' ? './' : './?lang=fr'} hrefLang={lang === 'fr' ? 'en' : 'fr'} lang={lang === 'fr' ? 'en' : 'fr'}>{lang === 'fr' ? 'English' : 'Français'}</a></div></header>
     <main id="demo" className="wrap">
       <div className="inv-intro"><h1>{t.title}</h1><p>{t.intro}</p></div>
       <div className="inv-pick">
