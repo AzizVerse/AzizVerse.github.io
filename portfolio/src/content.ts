@@ -69,6 +69,15 @@ const en = {
       ['Certificates', 'IBM DevOps and Software Engineering; NVIDIA workshops in deep learning, transformers and predictive maintenance']
     ]
   },
+  steps: {
+    label: 'Working together', title: 'How we work together.', intro: 'Four simple steps. You know the price before I start.',
+    items: [
+      { name: 'A free 20-minute call', text: 'You explain the problem, in English or French. I tell you honestly if I can help.' },
+      { name: 'A written offer', text: 'A fixed price, a delivery date and a clear list of what you will get.' },
+      { name: 'A first version to test', text: 'You pay a part at the start. You test the work on your own cases, then you pay the rest.' },
+      { name: 'The code is yours', text: 'After the last payment, you receive the full code and a short guide.' }
+    ]
+  },
   exploring: {
     label: 'My projects', title: 'What I build on my own.', intro: 'Open a project to see how it works.', details: 'See details', visit: 'Visit the website', how: 'How it works', main: 'Main points', discuss: 'Ask me about it', play: 'Play', pause: 'Pause',
     items: [
@@ -168,6 +177,15 @@ const fr: typeof en = {
       ['Cloud', 'Google Cloud, Docker, Linux, GitHub Actions'],
       ['Finance', 'Opérations de change, trésorerie, analyse des coûts de transaction'],
       ['Certificats', 'IBM DevOps and Software Engineering ; ateliers NVIDIA en deep learning, transformers et maintenance prédictive']
+    ]
+  },
+  steps: {
+    label: 'Travailler ensemble', title: 'Comment on travaille ensemble.', intro: 'Quatre étapes simples. Vous connaissez le prix avant que je commence.',
+    items: [
+      { name: 'Un appel gratuit de 20 minutes', text: 'Vous m’expliquez le problème, en français ou en anglais. Je vous dis honnêtement si je peux vous aider.' },
+      { name: 'Une offre écrite', text: 'Un prix fixe, une date de livraison et la liste claire de ce que vous recevrez.' },
+      { name: 'Une première version à tester', text: 'Vous payez une partie au départ. Vous testez le résultat sur vos propres cas, puis vous payez le reste.' },
+      { name: 'Le code est à vous', text: 'Après le dernier paiement, vous recevez tout le code et un guide court.' }
     ]
   },
   exploring: {

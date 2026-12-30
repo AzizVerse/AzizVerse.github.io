@@ -130,21 +130,24 @@ export default function App() {
           <div className="case-copy"><h4>{item.title}</h4><Flow steps={item.flow}/><dl><dt>{t.cases.problem}</dt><dd>{item.problem}</dd><dt>{t.cases.built}</dt><dd>{item.built}</dd><dt>{t.cases.result}</dt><dd className="case-result">{item.result}</dd></dl>{item.voice && <figure className="case-voice"><blockquote>{item.voice.quote}</blockquote><figcaption>{item.voice.by}</figcaption></figure>}</div>
         </article>)}</div>
       </section>
-      <section id="projects" className="page-section wrap"><SectionHeading number="03" label={t.exploring.label} title={t.exploring.title}>{t.exploring.intro}</SectionHeading>
+      <section id="steps" className="page-section wrap"><SectionHeading number="03" label={t.steps.label} title={t.steps.title}>{t.steps.intro}</SectionHeading>
+        <ol className="background-grid steps">{t.steps.items.map((item, i) => <li key={item.name}><article><span className="step-number" aria-hidden="true">{i + 1}</span><h3>{item.name}</h3><p>{item.text}</p></article></li>)}</ol>
+      </section>
+      <section id="projects" className="page-section wrap"><SectionHeading number="04" label={t.exploring.label} title={t.exploring.title}>{t.exploring.intro}</SectionHeading>
         <div className="project-grid">{t.exploring.items.map(item => <article className={`project-card${item.video ? '' : ' wide'}`} key={item.name}>
           <div className="project-visual">{item.video ? <Clip src={item.video} poster={item.image} label={item.alt}/> : <LaraDemo/>}</div>
           <div className="project-copy"><div className="project-top"><h3>{item.name}</h3><span className="tags">{item.tag}</span></div><p>{item.text}</p>
             <div className="project-links">{item.url && <a href={item.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.exploring.visit}: ${item.name}`}>{t.exploring.visit} <Arrow/></a>}<button onClick={() => setProject(item)} aria-label={`${t.exploring.details}: ${item.name}`}>{t.exploring.details} <Icon name="expand"/></button></div></div>
         </article>)}</div>
       </section>
-      <section id="background" className="page-section wrap"><SectionHeading number="04" label={t.background.label} title={t.background.title}/>
+      <section id="background" className="page-section wrap"><SectionHeading number="05" label={t.background.label} title={t.background.title}/>
         <div className="background-grid">{t.background.items.map((item, i) => <article key={item.name}><Icon name={backgroundIcons[i]}/><h3>{item.name}</h3><p className="degree">{item.role}</p><p>{item.text}</p><span className="tags">{item.date}</span></article>)}</div>
       </section>
-      <section id="about" className="about-section wrap"><SectionHeading number="05" label={t.about.label} title={t.about.title}/>
+      <section id="about" className="about-section wrap"><SectionHeading number="06" label={t.about.label} title={t.about.title}/>
         <div className="philosophy"><span className="quote-mark" aria-hidden="true">“</span><blockquote>{t.about.quote}</blockquote><p>{t.about.note}</p></div>
         <div className="skills"><h3>{t.about.skillsTitle}</h3><dl>{t.about.skills.map(([name, text]) => <div key={name}><dt>{name}</dt><dd>{text}</dd></div>)}</dl><a className="text-link" href={profile.ibm} target="_blank" rel="noopener noreferrer">{t.about.credential} <Arrow/></a></div>
       </section>
-      <section id="contact" className="contact-section wrap"><div className="contact-panel"><p className="eyebrow">06 / {t.contact.label}</p><h2>{t.contact.title[0]}<br/>{t.contact.title[1]}<em>{t.contact.title[2]}</em></h2><p>{t.contact.text}</p><div className="contact-actions"><a className="button primary" href={mailto}>{t.contact.button} <Icon name="mail"/></a>{cvLink}<button className="button secondary" onClick={() => setSharing(true)}>{t.contact.card} <Icon name="card"/></button></div><EmailList/></div>
+      <section id="contact" className="contact-section wrap"><div className="contact-panel"><p className="eyebrow">07 / {t.contact.label}</p><h2>{t.contact.title[0]}<br/>{t.contact.title[1]}<em>{t.contact.title[2]}</em></h2><p>{t.contact.text}</p><div className="contact-actions"><a className="button primary" href={mailto}>{t.contact.button} <Icon name="mail"/></a>{cvLink}<button className="button secondary" onClick={() => setSharing(true)}>{t.contact.card} <Icon name="card"/></button></div><EmailList/></div>
         <div className="social-row"><span>{t.contact.elsewhere}</span><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Icon name="linkedin"/> LinkedIn</a><a href={profile.github} target="_blank" rel="noopener noreferrer"><Icon name="github"/> GitHub</a><a href="#home">{t.nav.top} <Icon name="top"/></a></div>
       </section>
     </main><footer className="wrap site-footer"><span>© 2026 {profile.brand}</span><span>{t.footer}</span></footer>
