@@ -7,7 +7,7 @@ if (url) {
   const preview = `${url}/assets/og-image.png`;
   const html = readFileSync('dist/index.html', 'utf8').replace('</head>', `<link rel="canonical" href="${url}/"/><meta property="og:url" content="${url}/"/><meta property="og:image" content="${preview}"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:image" content="${preview}"/></head>`);
   writeFileSync('dist/index.html', html);
-  const demos = ['invoice-demo', 'payment-demo'];
+  const demos = ['invoice-demo', 'payment-demo', 'support-demo'];
   for (const demo of demos) {
     const file = `dist/${demo}/index.html`;
     writeFileSync(file, readFileSync(file, 'utf8').replace('</head>', `<link rel="canonical" href="${url}/${demo}/"/><meta property="og:url" content="${url}/${demo}/"/><meta property="og:image" content="${preview}"/></head>`));

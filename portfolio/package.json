@@ -10,7 +10,8 @@
     "preview": "vite preview --host 127.0.0.1",
     "lint": "eslint src",
     "check:invoice": "node scripts/check-invoice.mjs",
-    "check:payment": "node scripts/check-payment.mjs"
+    "check:payment": "node scripts/check-payment.mjs",
+    "check:support": "node scripts/check-support.mjs"
   },
   "dependencies": {
     "@phosphor-icons/core": "^2.1.1",
