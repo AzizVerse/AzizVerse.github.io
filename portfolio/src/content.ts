@@ -110,7 +110,7 @@ const fr: typeof en = {
   location: 'Basé en Tunisie', remote: 'Travail à distance',
   headline: ['Je crée des plateformes financières et des outils d’IA qui ', 'remplacent le travail manuel', '.'],
   intro: 'J’aide les entreprises à remplacer les tableurs, les e-mails et les documents papier par des logiciels fiables. Je m’occupe de la conception, du code et du déploiement cloud.',
-  cta: 'Parlez-moi de votre projet', cv: 'Télécharger mon CV', demo: 'Essayer la démo de factures', payDemo: 'Essayer la démo de paiements', supportDemo: 'Essayer la démo d’assistant de support', cvFile: './cv/Aziz-Ben-Mahmoud-CV-FR.pdf',
+  cta: 'Parlez-moi de votre projet', cv: 'Télécharger mon CV', demo: 'Essayer la démo de factures', payDemo: 'Essayer la démo de paiements', supportDemo: 'Essayer la démo de support', cvFile: './cv/Aziz-Ben-Mahmoud-CV-FR.pdf',
   caption: 'De l’idée au logiciel qui fonctionne.', identity: ['INGÉNIEUR.', 'CTO. BÂTISSEUR.'],
   strip: 'Je travaille en français, en anglais et en arabe.',
   nav: { services: 'Services', work: 'Réalisations', projects: 'Projets', about: 'À propos', contact: 'Contact', share: 'Partager', shareShort: 'Partager', skip: 'Aller au contenu', top: 'Haut de page' },
