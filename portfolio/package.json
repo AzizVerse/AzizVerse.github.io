@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "preview": "vite preview --host 127.0.0.1",
     "lint": "eslint src",
-    "check:invoice": "node scripts/check-invoice.mjs"
+    "check:invoice": "node scripts/check-invoice.mjs",
+    "check:payment": "node scripts/check-payment.mjs"
   },
   "dependencies": {
     "@phosphor-icons/core": "^2.1.1",

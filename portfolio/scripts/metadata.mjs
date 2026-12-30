@@ -7,9 +7,12 @@ if (url) {
   const preview = `${url}/assets/og-image.png`;
   const html = readFileSync('dist/index.html', 'utf8').replace('</head>', `<link rel="canonical" href="${url}/"/><meta property="og:url" content="${url}/"/><meta property="og:image" content="${preview}"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta name="twitter:image" content="${preview}"/></head>`);
   writeFileSync('dist/index.html', html);
-  const demo = 'dist/invoice-demo/index.html';
-  writeFileSync(demo, readFileSync(demo, 'utf8').replace('</head>', `<link rel="canonical" href="${url}/invoice-demo/"/><meta property="og:url" content="${url}/invoice-demo/"/><meta property="og:image" content="${preview}"/></head>`));
-  writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${url.replace(/&/g,'&amp;')}/</loc></url><url><loc>${url.replace(/&/g,'&amp;')}/invoice-demo/</loc></url></urlset>`);
+  const demos = ['invoice-demo', 'payment-demo'];
+  for (const demo of demos) {
+    const file = `dist/${demo}/index.html`;
+    writeFileSync(file, readFileSync(file, 'utf8').replace('</head>', `<link rel="canonical" href="${url}/${demo}/"/><meta property="og:url" content="${url}/${demo}/"/><meta property="og:image" content="${preview}"/></head>`));
+  }
+  writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', ...demos.map(d => `${d}/`)].map(p => `<url><loc>${url.replace(/&/g,'&amp;')}/${p}</loc></url>`).join('')}</urlset>`);
   writeFileSync('dist/robots.txt', `User-agent: *\nAllow: ${path || '/'}\nSitemap: ${url}/sitemap.xml\n`);
   console.log('Canonical, social metadata, and sitemap generated.');
 } else {

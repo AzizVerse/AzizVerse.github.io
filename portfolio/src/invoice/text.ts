@@ -8,7 +8,7 @@ const en = {
   samples: 'Invented sample invoices', open: 'Open your own PDF', drop: 'Drop the PDF to check it',
   privacy: 'Your PDF stays in this browser. It is never uploaded.',
   reading: 'Reading the invoice', page: (name: string) => `First page of the invoice: ${name}`,
-  details: 'What it read', checksTitle: 'What it checked', bank: 'Bank payments', bankNote: 'Invented bank statement', csv: 'Download as CSV',
+  details: 'What it read', checksTitle: 'What it checked', bank: 'Bank payments', bankNote: 'Invented bank statement', other: 'Match a whole bank statement', csv: 'Download as CSV',
   notFound: 'Not found', show: 'Show on the invoice',
   fields: { supplier: 'Supplier', number: 'Invoice number', date: 'Invoice date', due: 'Due date', vatId: 'VAT number', net: 'Total before VAT', vat: 'VAT', total: 'Total to pay', iban: 'IBAN' } as Record<FieldName, string>,
   verdict: {
@@ -43,7 +43,7 @@ const fr: typeof en = {
   samples: 'Exemples de factures fictives', open: 'Ouvrir votre PDF', drop: 'Déposez le PDF pour le contrôler',
   privacy: 'Votre PDF reste dans ce navigateur. Il n’est jamais envoyé.',
   reading: 'Lecture de la facture', page: name => `Première page de la facture : ${name}`,
-  details: 'Données lues', checksTitle: 'Contrôles', bank: 'Paiements bancaires', bankNote: 'Relevé bancaire fictif', csv: 'Télécharger en CSV',
+  details: 'Données lues', checksTitle: 'Contrôles', bank: 'Paiements bancaires', bankNote: 'Relevé bancaire fictif', other: 'Rapprocher tout un relevé bancaire', csv: 'Télécharger en CSV',
   notFound: 'Non trouvé', show: 'Voir sur la facture',
   fields: { supplier: 'Fournisseur', number: 'Numéro de facture', date: 'Date de facture', due: 'Échéance', vatId: 'Numéro de TVA', net: 'Total HT', vat: 'TVA', total: 'Total TTC', iban: 'IBAN' },
   verdict: {

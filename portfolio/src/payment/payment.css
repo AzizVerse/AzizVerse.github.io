@@ -1,0 +1,19 @@
+/* On top of invoice.css, which holds the shared look of the demos */
+.pay-example{align-items:center;gap:10px 24px}.inv .pay-example .inv-csv{display:inline-flex;align-items:center;gap:7px;border:0;padding:0;min-height:44px;color:var(--accent);background:none}
+.pay-open{display:flex;flex-wrap:wrap;gap:10px}.pay-file{display:flex;align-items:center;gap:6px;margin-top:8px;max-width:240px;overflow-wrap:anywhere}.pay-file .icon{color:var(--accent);font-size:16px}
+#rows-title:focus{outline:none}
+.pay-filter{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.pay-filter button{min-height:44px;padding:8px 16px;background:none;border:1px solid var(--line);border-radius:50px;color:var(--text-2);font-size:14px;transition:background .2s,border-color .2s}.pay-filter b{font-weight:600;margin-left:4px;font-variant-numeric:tabular-nums}
+.pay-filter button:hover{background:var(--hover)}.pay-filter button[aria-pressed=true]{border-color:var(--accent);background:var(--tint)}
+.pay-rows>li{display:grid;grid-template-columns:11.5em minmax(0,1fr) auto;gap:4px 24px;align-items:start;padding:18px 0;font-size:16px}
+.pay-status{display:flex;align-items:center;gap:9px;font-size:15px;color:var(--muted)}.pay-status .icon{font-size:20px}
+.pay-rows [data-state=ok] .pay-status{color:var(--accent)}.pay-rows [data-state=warn] .pay-status{color:var(--warn)}.pay-rows [data-state=bad] .pay-status{color:var(--bad)}
+.pay-who,.pay-sum{display:grid;gap:3px}.pay-who strong,.pay-sum strong{font-weight:550;overflow-wrap:anywhere}.pay-sum{text-align:right;font-variant-numeric:tabular-nums}.pay-sum small{color:var(--text-2)}
+.pay-link{grid-column:2/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px;margin-top:6px}
+.pay-link p{display:grid;gap:3px;margin:0;font-size:14px;line-height:1.5;color:var(--text-2);flex:1 1 300px;min-width:0;overflow-wrap:anywhere}.pay-link b,.pay-loose b{font-weight:550;white-space:nowrap}
+.pay-link>div{display:flex;gap:8px}.pay-link button{min-height:44px;padding:8px 14px;border:1px solid transparent;border-radius:6px;background:none;color:var(--text-3);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.pay-link button:hover{background:var(--hover)}.pay-link .pay-yes{background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:500}.pay-link .pay-yes:hover{background:var(--accent-hover)}
+.pay-loose{margin-top:56px}.pay-loose>p,.pay-skipped{font-size:15px;color:var(--text-3);margin:8px 0 14px}.pay-loose li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding:14px 0;font-size:15px}.pay-loose li>span{overflow-wrap:anywhere;min-width:0}
+.pay-loose select{font:inherit;font-size:15px;min-height:44px;max-width:100%;width:320px;padding:8px 12px;border:1px solid var(--muted);border-radius:6px;background:var(--surface);color:var(--text)}.pay-loose select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.pay-skipped{margin-top:28px}
+@media(max-width:700px){.pay-open,.pay-open .button,.pay-open>div{width:100%}.pay-file{max-width:none}.pay-rows>li{grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}.pay-status{grid-column:1/-1;font-size:14px}.pay-link{grid-column:1/-1}.pay-link p{flex-basis:100%}.pay-loose select{width:100%}}

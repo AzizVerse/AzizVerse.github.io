@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type DragEvent } from 'react';
 import { lang, profile } from '../content';
+import { saveCsv } from '../csv';
 import { Icon, type IconName } from '../icons';
 import { ThemeToggle } from '../theme';
 import { analyse, type Check, type FieldName, type Result } from './engine.ts';
@@ -30,15 +31,6 @@ function verdict({ checks, match, currency }: Result): { state: Check['state']; 
   if (missing.length) return { state: 'warn', title: v.missing, detail: list };
   return { state: 'ok', title: v.ok, detail: match.kind === 'none' ? v.okTextNoPay : v.okText };
 }
-function saveCsv({ name, result }: Loaded) {
-  // Quoted, and never starting with a character a spreadsheet would run as a formula
-  const cell = (s: string | number) => `"${String(s).replace(/^[=+\-@\t]/, "'$&").replace(/"/g, '""')}"`;
-  const rows = NAMES.map(n => [t.fields[n], result.fields[n]?.value ?? '']);
-  const href = URL.createObjectURL(new Blob(['\ufeff', rows.map(r => r.map(cell).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' }));
-  const link = document.createElement('a'); link.href = href; link.download = `${name.replace(/\.pdf$/i, '')}.csv`; link.click();
-  setTimeout(() => URL.revokeObjectURL(href), 1000);
-}
-
 export default function InvoiceDemo() {
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const [picked, setPicked] = useState<string>(samples[1].id);
@@ -94,7 +86,7 @@ export default function InvoiceDemo() {
           <b aria-hidden="true"/>
         </div>
         <div className="inv-side">
-          <section aria-labelledby="read-title"><div className="inv-head"><h2 id="read-title">{t.details}</h2><button type="button" className="inv-csv" onClick={() => saveCsv(loaded)}><Icon name="download"/>{t.csv}</button></div>
+          <section aria-labelledby="read-title"><div className="inv-head"><h2 id="read-title">{t.details}</h2><button type="button" className="inv-csv" onClick={() => saveCsv(`${loaded.name.replace(/\.pdf$/i, '')}.csv`, NAMES.map(n => [t.fields[n], result.fields[n]?.value ?? '']))}><Icon name="download"/>{t.csv}</button></div>
             <ul className="inv-fields" onMouseLeave={() => setActive(null)}>{NAMES.map(n => { const f = result.fields[n]; return <li key={n}>{f
               ? <button type="button" title={t.show} aria-pressed={active === n} onMouseEnter={() => setActive(n)} onFocus={() => setActive(n)} onBlur={() => setActive(null)} onClick={() => setActive(n)}><span>{t.fields[n]}</span><strong>{show(n, f.value, result.currency)}</strong></button>
               : <div><span>{t.fields[n]}</span><em>{t.notFound}</em></div>}</li>; })}</ul></section>
@@ -103,7 +95,8 @@ export default function InvoiceDemo() {
         </div>
         <section className="inv-bank" aria-labelledby="bank-title"><div className="inv-head"><h2 id="bank-title">{t.bank}</h2><small>{t.bankNote}</small></div>
           <p>{result.match.kind === 'partial' || result.match.kind === 'over' ? t.gap(result.match.kind, cash(result.match.payment!.amount), cash(result.match.gap!)) : t.match[result.match.kind]}</p>
-          <ul>{payments.map(p => <li key={p.id} data-match={result.match.payment?.id === p.id}><time dateTime={p.date}>{date(p.date)}</time><span>{p.label}</span><strong>{euro(p.amount)}</strong></li>)}</ul></section>
+          <ul>{payments.map(p => <li key={p.id} data-match={result.match.payment?.id === p.id}><time dateTime={p.date}>{date(p.date)}</time><span>{p.label}</span><strong>{euro(p.amount)}</strong></li>)}</ul>
+          <a className="inv-csv" href={lang === 'fr' ? '../payment-demo/?lang=fr' : '../payment-demo/'}>{t.other} <Icon name="next"/></a></section>
       </div>}
 
       <div className="inv-end"><section><h2>{t.project}</h2><p>{t.projectText}</p><a className="button primary" href={`mailto:${profile.email}?subject=${encodeURIComponent(t.subject)}`}>{t.cta} <Icon name="mail"/></a></section>

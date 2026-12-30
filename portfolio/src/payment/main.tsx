@@ -1,0 +1,11 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { lang } from '../content';
+import PaymentDemo from './PaymentDemo';
+import { text } from './text';
+import '../styles.css';
+import '../invoice/invoice.css';
+import './payment.css';
+document.documentElement.lang = lang;
+document.title = text.pageTitle;
+createRoot(document.getElementById('root')!).render(<StrictMode><PaymentDemo/></StrictMode>);
