@@ -121,7 +121,7 @@ export default function App() {
       </section>
       <section id="services" className="page-section wrap">
         <SectionHeading number="01" label={t.services.label} title={t.services.title}>{t.services.intro}</SectionHeading>
-        <div className="service-list">{t.services.items.map((item, i) => <article key={item.name}><Icon name={serviceIcons[i]}/><div><h3>{item.name}</h3><p>{item.text}</p><span className="tags">{item.tags}</span>{serviceIcons[i] === 'file' && <p className="service-demo">{demoLink}<br/><a className="text-link demo-link" href={lang === 'fr' ? './payment-demo/?lang=fr' : './payment-demo/'}>{t.payDemo} <Icon name="next"/></a></p>}</div></article>)}</div>
+        <div className="service-list">{t.services.items.map((item, i) => <article key={item.name}><Icon name={serviceIcons[i]}/><div><h3>{item.name}</h3><p>{item.text}</p><span className="tags">{item.tags}</span>{serviceIcons[i] === 'file' && <p className="service-demo">{demoLink}<br/><a className="text-link demo-link" href={lang === 'fr' ? './payment-demo/?lang=fr' : './payment-demo/'}>{t.payDemo} <Icon name="next"/></a></p>}{serviceIcons[i] === 'robot' && <p className="service-demo"><a className="text-link demo-link" href={lang === 'fr' ? './support-demo/?lang=fr' : './support-demo/'}>{t.supportDemo} <Icon name="next"/></a></p>}</div></article>)}</div>
       </section>
       <section id="work" className="page-section wrap">
         <SectionHeading number="02" label={t.cases.label} title={t.cases.title}>{t.cases.intro}</SectionHeading>
