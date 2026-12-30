@@ -141,7 +141,7 @@ export default function App() {
         </article>)}</div>
       </section>
       <section id="background" className="page-section wrap"><SectionHeading number="05" label={t.background.label} title={t.background.title}/>
-        <div className="background-grid">{t.background.items.map((item, i) => <article key={item.name}><Icon name={backgroundIcons[i]}/><h3>{item.name}</h3><p className="degree">{item.role}</p><p>{item.text}</p><span className="tags">{item.date}</span></article>)}</div>
+        <div className="background-grid">{t.background.items.map((item, i) => <article key={item.name}><Icon name={backgroundIcons[i]}/><h3>{item.name}</h3><p className="degree">{item.role}</p><p>{item.text}</p><span className="tags">{item.date}</span>{item.voice && <figure className="case-voice"><blockquote>{item.voice.quote}</blockquote><figcaption>{item.voice.by}</figcaption></figure>}</article>)}</div>
       </section>
       <section id="about" className="about-section wrap"><SectionHeading number="06" label={t.about.label} title={t.about.title}/>
         <div className="philosophy"><span className="quote-mark" aria-hidden="true">“</span><blockquote>{t.about.quote}</blockquote><p>{t.about.note}</p></div>

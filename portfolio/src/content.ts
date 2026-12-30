@@ -38,7 +38,7 @@ const en = {
       { company: 'OptyConseil', kind: 'IT support', role: 'Independent Software Engineer', date: 'May – Jul 2026', title: 'A helpdesk that prepares the answer', flow: ['Ticket', 'Sorting', 'Document search', 'Draft reply', 'Human check'],
         problem: 'Help the support team find the right information and answer tickets.',
         built: 'Ticket classification and document search, connected to the internal knowledge base, with reply drafts in French.',
-        result: 'A person checks every reply before it is sent.' },
+        result: 'A person checks every reply before it is sent.', voice: { quote: '“He was able to translate [our] requirements into working software and explain the technical decisions to the people using it.”', by: 'Maher Ben Khemis, Team Leader, OptyConseil' } },
       { company: 'VISTASY', kind: 'AI skincare', role: 'Independent Software Engineer', date: 'Dec 2025 – Feb 2026', title: 'Store products inside a skincare adviser', flow: ['Store catalogue', 'Ingredients', 'Stock', 'Recommendation', 'Analytics'],
         problem: 'Connect retail product catalogues to a skincare recommendation platform.',
         built: 'Catalogue integration covering ingredients, names and stock, plus analytics designed with privacy in mind.',
@@ -51,7 +51,7 @@ const en = {
     items: [
       { name: 'BTK Bank', role: 'Java Developer Intern', date: 'Feb – Aug 2025', text: 'Built a loan workflow application with role-based routing and audit trails, and added two machine learning models trained on public data: loan approval and risk score.' },
       { name: 'GOMYCODE', role: 'AI & Web Development Instructor', date: 'Jan 2021 – Aug 2023', text: 'Trained 100+ learners through practical projects, workshops and code reviews.' },
-      { name: 'ESPRIT', role: 'Engineering Degree in IT, Finance & AI', date: '2022 – 2025', text: 'Software engineering with a specialization in finance and artificial intelligence.' },
+      { name: 'ESPRIT', role: 'Engineering Degree in IT, Finance & AI', date: '2022 – 2025', text: 'Software engineering with a specialization in finance and artificial intelligence.', voice: { quote: '“What distinguished Aziz was his ability to approach the project from both technical and business perspectives.”', by: 'Shema Essaddi, Faculty Member and Project Supervisor, ESPRIT' } },
       { name: 'ISET Charguia', role: 'B.Sc. in Computer System Development', date: '2018 – 2022', text: 'Software development, applied programming and computer systems.' }
     ]
   },
@@ -148,7 +148,7 @@ const fr: typeof en = {
       { company: 'OptyConseil', kind: 'Support IT', role: 'Ingénieur logiciel indépendant', date: 'Mai – Juil. 2026', title: 'Un helpdesk qui prépare la réponse', flow: ['Ticket', 'Tri', 'Recherche', 'Projet de réponse', 'Validation humaine'],
         problem: 'Aider l’équipe support à trouver la bonne information et à répondre aux tickets.',
         built: 'Classification des tickets et recherche documentaire, reliées à la base de connaissances interne, avec des projets de réponse en français.',
-        result: 'Une personne valide chaque réponse avant l’envoi.' },
+        result: 'Une personne valide chaque réponse avant l’envoi.', voice: { quote: '« Il a su traduire [nos] besoins en un logiciel qui fonctionne et expliquer les choix techniques aux personnes qui l’utilisent. »', by: 'Maher Ben Khemis, Team Leader, OptyConseil (traduit de l’anglais)' } },
       { company: 'VISTASY', kind: 'Soins de la peau et IA', role: 'Ingénieur logiciel indépendant', date: 'Déc. 2025 – Févr. 2026', title: 'Les produits du magasin dans un conseiller beauté', flow: ['Catalogue', 'Ingrédients', 'Stock', 'Recommandation', 'Analyse'],
         problem: 'Relier les catalogues de produits à une plateforme de recommandation de soins.',
         built: 'Intégration des catalogues (ingrédients, noms et stocks) et outils d’analyse respectueux de la vie privée.',
@@ -161,7 +161,7 @@ const fr: typeof en = {
     items: [
       { name: 'BTK Bank', role: 'Développeur Java (stage)', date: 'Févr. – Août 2025', text: 'Application de gestion des prêts avec routage par rôle et historique des actions, et deux modèles de machine learning entraînés sur des données publiques : accord de prêt et score de risque.' },
       { name: 'GOMYCODE', role: 'Formateur en IA et développement web', date: 'Janv. 2021 – Août 2023', text: 'Formation de plus de 100 apprenants : projets pratiques, ateliers et revues de code.' },
-      { name: 'ESPRIT', role: 'Diplôme d’ingénieur en informatique, Finance et IA', date: '2022 – 2025', text: 'Génie logiciel, avec une spécialisation en finance et intelligence artificielle.' },
+      { name: 'ESPRIT', role: 'Diplôme d’ingénieur en informatique, Finance et IA', date: '2022 – 2025', text: 'Génie logiciel, avec une spécialisation en finance et intelligence artificielle.', voice: { quote: '« Ce qui distinguait Aziz, c’était sa capacité à aborder le projet sous l’angle technique et sous l’angle métier. »', by: 'Shema Essaddi, corps enseignant et encadrement de projet, ESPRIT (traduit de l’anglais)' } },
       { name: 'ISET Charguia', role: 'Licence en développement des systèmes informatiques', date: '2018 – 2022', text: 'Développement logiciel, programmation appliquée et systèmes informatiques.' }
     ]
   },
