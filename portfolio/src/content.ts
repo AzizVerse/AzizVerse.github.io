@@ -7,10 +7,10 @@ export const profile = {
 };
 
 const en = {
-  role: 'CTO & Software Engineer | Fintech platforms & AI automation',
+  role: 'CTO & Software Engineer | Web, AI & Cloud',
   location: 'Based in Tunisia', remote: 'Working remotely',
-  headline: ['I build financial platforms and AI tools that ', 'replace manual work', '.'],
-  intro: 'I help companies turn spreadsheets, emails and paper documents into software their teams can rely on. I handle the design, the code and the cloud deployment.',
+  headline: ['I build software and AI tools that ', 'replace manual work', '.'],
+  intro: 'I build web applications, AI assistants and automations for companies, from the design to the cloud. I know finance especially well: payments, invoices and treasury.',
   cta: 'Tell me about your project', cv: 'Download CV', demo: 'Try the invoice demo', payDemo: 'Try the payment matching demo', supportDemo: 'Try the support assistant demo', cvFile: './cv/Aziz-Ben-Mahmoud-CV-EN.pdf',
   caption: 'From idea to working software.', identity: ['ENGINEER.', 'CTO. BUILDER.'],
   strip: 'Working in English, French and Arabic.',
@@ -18,11 +18,12 @@ const en = {
   services: {
     label: 'Services', title: 'What I can do for you.', intro: 'For small companies, and for agencies that need an extra developer.',
     items: [
-      { name: 'Finance platforms', text: 'Web applications for treasury, payments, invoicing and reporting, with user roles and a clear history of every action.', tags: 'Django · React · PostgreSQL' },
-      { name: 'Document & invoice automation', text: 'Tools that read PDFs, images and Excel files, check the data, match payments and send reminders.', tags: 'OCR · Python · Microsoft Graph' },
+      { name: 'Web applications', text: 'Customer portals, dashboards and internal tools for any business, built from scratch or added to what you already have.', tags: 'React · Django · TypeScript' },
       { name: 'AI assistants', text: 'Assistants that search your own documents, sort requests and draft replies. Your team checks before anything is sent.', tags: 'LLM · RAG · AI agents' },
+      { name: 'Document & invoice automation', text: 'Tools that read PDFs, images and Excel files, check the data, match payments and send reminders.', tags: 'OCR · Python · Microsoft Graph' },
       { name: 'Integrations', text: 'Your tools connected to each other: email, market data, product catalogues and other services, so nobody copies data by hand.', tags: 'REST APIs · Microsoft Graph · LSEG' },
-      { name: 'Cloud & quality', text: 'Your application put online with backups, monitoring and automated tests, so updates are safer.', tags: 'Google Cloud · Docker · CI/CD' },
+      { name: 'Cloud & DevOps', text: 'Your application put online with backups, monitoring and automated tests, so updates are safer.', tags: 'Google Cloud · Docker · CI/CD' },
+      { name: 'Finance platforms', text: 'Web applications for treasury, payments, invoicing and reporting, with user roles and a clear history of every action.', tags: 'Django · React · PostgreSQL' },
       { name: 'Training & workshops', text: 'Practical sessions in AI and web development for your team. I have trained 100+ learners.', tags: 'Python · Web · AI' }
     ]
   },
@@ -106,10 +107,10 @@ const en = {
 };
 
 const fr: typeof en = {
-  role: 'CTO & ingénieur logiciel | Plateformes fintech et automatisation IA',
+  role: 'CTO & ingénieur logiciel | Web, IA et cloud',
   location: 'Basé en Tunisie', remote: 'Travail à distance',
-  headline: ['Je crée des plateformes financières et des outils d’IA qui ', 'remplacent le travail manuel', '.'],
-  intro: 'J’aide les entreprises à remplacer les tableurs, les e-mails et les documents papier par des logiciels fiables. Je m’occupe de la conception, du code et du déploiement cloud.',
+  headline: ['Je crée des logiciels et des outils d’IA qui ', 'remplacent le travail manuel', '.'],
+  intro: 'Je développe des applications web, des assistants IA et des automatisations pour les entreprises, de la conception au cloud. Je connais particulièrement bien la finance : paiements, factures et trésorerie.',
   cta: 'Parlez-moi de votre projet', cv: 'Télécharger mon CV', demo: 'Essayer la démo de factures', payDemo: 'Essayer la démo de paiements', supportDemo: 'Essayer la démo de support', cvFile: './cv/Aziz-Ben-Mahmoud-CV-FR.pdf',
   caption: 'De l’idée au logiciel qui fonctionne.', identity: ['INGÉNIEUR.', 'CTO. BÂTISSEUR.'],
   strip: 'Je travaille en français, en anglais et en arabe.',
@@ -117,11 +118,12 @@ const fr: typeof en = {
   services: {
     label: 'Services', title: 'Ce que je peux faire pour vous.', intro: 'Pour les petites entreprises, et pour les agences qui ont besoin d’un développeur en renfort.',
     items: [
-      { name: 'Plateformes financières', text: 'Applications web pour la trésorerie, les paiements, la facturation et le reporting, avec des accès par rôle et un historique clair de chaque action.', tags: 'Django · React · PostgreSQL' },
-      { name: 'Automatisation des documents et factures', text: 'Des outils qui lisent les PDF, les images et les fichiers Excel, contrôlent les données, rapprochent les paiements et envoient les relances.', tags: 'OCR · Python · Microsoft Graph' },
+      { name: 'Applications web', text: 'Espaces clients, tableaux de bord et outils internes pour tout type d’entreprise, créés de zéro ou ajoutés à votre existant.', tags: 'React · Django · TypeScript' },
       { name: 'Assistants IA', text: 'Des assistants qui cherchent dans vos documents, trient les demandes et préparent les réponses. Votre équipe vérifie avant chaque envoi.', tags: 'LLM · RAG · Agents IA' },
+      { name: 'Automatisation des documents et factures', text: 'Des outils qui lisent les PDF, les images et les fichiers Excel, contrôlent les données, rapprochent les paiements et envoient les relances.', tags: 'OCR · Python · Microsoft Graph' },
       { name: 'Intégrations', text: 'Vos outils reliés entre eux : e-mail, données de marché, catalogues de produits et autres services, pour ne plus recopier les données à la main.', tags: 'API REST · Microsoft Graph · LSEG' },
-      { name: 'Cloud et qualité', text: 'Votre application mise en ligne avec sauvegardes, supervision et tests automatisés, pour des mises à jour plus sûres.', tags: 'Google Cloud · Docker · CI/CD' },
+      { name: 'Cloud et DevOps', text: 'Votre application mise en ligne avec sauvegardes, supervision et tests automatisés, pour des mises à jour plus sûres.', tags: 'Google Cloud · Docker · CI/CD' },
+      { name: 'Plateformes financières', text: 'Applications web pour la trésorerie, les paiements, la facturation et le reporting, avec des accès par rôle et un historique clair de chaque action.', tags: 'Django · React · PostgreSQL' },
       { name: 'Formation et ateliers', text: 'Des sessions pratiques en IA et développement web pour votre équipe. J’ai formé plus de 100 apprenants.', tags: 'Python · Web · IA' }
     ]
   },

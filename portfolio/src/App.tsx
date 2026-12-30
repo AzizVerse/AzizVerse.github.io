@@ -5,7 +5,7 @@ import { ThemeToggle } from './theme';
 import { Clip, LaraDemo, ScanDemo } from './demos';
 
 // In the order of the lists in content.ts
-const serviceIcons: IconName[] = ['bank', 'file', 'robot', 'plugs', 'cloud', 'teach'];
+const serviceIcons: IconName[] = ['code', 'robot', 'file', 'plugs', 'cloud', 'bank', 'teach'];
 const caseIcons: IconName[] = ['money', 'headset', 'drop'];
 const backgroundIcons: IconName[] = ['bank', 'teach', 'degree', 'code'];
 
@@ -117,7 +117,7 @@ export default function App() {
         <div className="hero-identity" aria-hidden="true" onPointerMove={tilt} onPointerLeave={e => { e.currentTarget.style.cssText = ''; }}><span className="identity-top">AZIZ / BEN MAHMOUD</span>
           <ScanDemo/><div className="identity-bottom"><span>{t.caption}</span><span>{t.scan.note}</span></div>
         </div>
-        <div className="hero-strip"><span>{t.strip}</span><span>FinTech <span aria-hidden="true">/</span> AI <span aria-hidden="true">/</span> Cloud</span></div>
+        <div className="hero-strip"><span>{t.strip}</span><span>Web <span aria-hidden="true">/</span> {lang === 'fr' ? 'IA' : 'AI'} <span aria-hidden="true">/</span> Cloud <span aria-hidden="true">/</span> FinTech</span></div>
       </section>
       <section id="services" className="page-section wrap">
         <SectionHeading number="01" label={t.services.label} title={t.services.title}>{t.services.intro}</SectionHeading>
