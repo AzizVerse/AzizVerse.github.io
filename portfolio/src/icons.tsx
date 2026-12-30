@@ -10,6 +10,7 @@ import check from '@phosphor-icons/core/assets/regular/check-circle.svg?raw';
 import play from '@phosphor-icons/core/assets/regular/play.svg?raw';
 import pause from '@phosphor-icons/core/assets/regular/pause.svg?raw';
 import expand from '@phosphor-icons/core/assets/regular/arrows-out-simple.svg?raw';
+import phone from '@phosphor-icons/core/assets/regular/phone.svg?raw';
 import mail from '@phosphor-icons/core/assets/regular/envelope-simple.svg?raw';
 import share from '@phosphor-icons/core/assets/regular/share-network.svg?raw';
 import card from '@phosphor-icons/core/assets/regular/address-book.svg?raw';
@@ -36,7 +37,7 @@ import wrong from '@phosphor-icons/core/assets/regular/x-circle.svg?raw';
 import skip from '@phosphor-icons/core/assets/regular/minus-circle.svg?raw';
 import upload from '@phosphor-icons/core/assets/regular/upload-simple.svg?raw';
 
-const icons = { up, next, top, download, copy, close, check, play, pause, expand, mail, share, card, linkedin, github, mic, bank, file, robot, plugs, cloud, teach, degree, money, headset, drop, code, work, squares, warning, wrong, skip, upload, sun, moon };
+const icons = { up, next, top, download, copy, close, check, play, pause, expand, phone, mail, share, card, linkedin, github, mic, bank, file, robot, plugs, cloud, teach, degree, money, headset, drop, code, work, squares, warning, wrong, skip, upload, sun, moon };
 export type IconName = keyof typeof icons;
 export function Icon({ name }: { name: IconName }) {
   return <span className={`icon icon-${name}`} aria-hidden="true" dangerouslySetInnerHTML={{ __html: icons[name] }}/>;

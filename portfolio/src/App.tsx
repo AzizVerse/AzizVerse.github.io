@@ -7,6 +7,7 @@ import { Clip, LaraDemo, ScanDemo } from './demos';
 // In the order of the lists in content.ts
 const serviceIcons: IconName[] = ['code', 'robot', 'file', 'plugs', 'cloud', 'bank', 'teach'];
 const caseIcons: IconName[] = ['money', 'headset', 'drop'];
+const stepIcons: IconName[] = ['phone', 'file', 'check', 'code'];
 const backgroundIcons: IconName[] = ['bank', 'teach', 'degree', 'code'];
 
 const pageUrl = `${profile.siteUrl}/${lang === 'fr' ? '?lang=fr' : ''}`;
@@ -131,7 +132,7 @@ export default function App() {
         </article>)}</div>
       </section>
       <section id="steps" className="page-section wrap"><SectionHeading number="03" label={t.steps.label} title={t.steps.title}>{t.steps.intro}</SectionHeading>
-        <ol className="background-grid steps">{t.steps.items.map((item, i) => <li key={item.name}><article><span className="step-number" aria-hidden="true">{i + 1}</span><h3>{item.name}</h3><p>{item.text}</p></article></li>)}</ol>
+        <ol className="steps">{t.steps.items.map((item, i) => <li key={item.name}><Icon name={stepIcons[i]}/><div><h3><span aria-hidden="true">{i + 1}.</span> {item.name}</h3><p>{item.text}</p></div></li>)}</ol>
       </section>
       <section id="projects" className="page-section wrap"><SectionHeading number="04" label={t.exploring.label} title={t.exploring.title}>{t.exploring.intro}</SectionHeading>
         <div className="project-grid">{t.exploring.items.map(item => <article className={`project-card${item.video ? '' : ' wide'}`} key={item.name}>
