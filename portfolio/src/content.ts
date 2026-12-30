@@ -42,7 +42,8 @@ const en = {
       { company: 'VISTASY', kind: 'AI skincare', role: 'Independent Software Engineer', date: 'Dec 2025 – Feb 2026', title: 'Store products inside a skincare adviser', flow: ['Store catalogue', 'Ingredients', 'Stock', 'Recommendation', 'Analytics'],
         problem: 'Connect retail product catalogues to a skincare recommendation platform.',
         built: 'Catalogue integration covering ingredients, names and stock, plus analytics designed with privacy in mind.',
-        result: 'The analytics follow how customers interact with recommendations.' }
+        result: 'The analytics follow how customers interact with recommendations.',
+        voice: { quote: '“He understood what the product needed, how shoppers behaved and what we owed them in terms of privacy, and he turned all three into a practical, working solution.”', by: 'Ahmed Badaoui Badis, CEO, VISTASY' } }
     ]
   },
   background: {
@@ -142,7 +143,8 @@ const fr: typeof en = {
       { company: 'VISTASY', kind: 'Soins de la peau et IA', role: 'Ingénieur logiciel indépendant', date: 'Déc. 2025 – Févr. 2026', title: 'Les produits du magasin dans un conseiller beauté', flow: ['Catalogue', 'Ingrédients', 'Stock', 'Recommandation', 'Analyse'],
         problem: 'Relier les catalogues de produits à une plateforme de recommandation de soins.',
         built: 'Intégration des catalogues (ingrédients, noms et stocks) et outils d’analyse respectueux de la vie privée.',
-        result: 'L’analyse suit les interactions des clients avec les recommandations.' }
+        result: 'L’analyse suit les interactions des clients avec les recommandations.',
+        voice: { quote: '« Il a compris ce dont le produit avait besoin, comment les clients se comportaient et ce que nous leur devions en matière de vie privée, et il a transformé les trois en une solution pratique qui fonctionne. »', by: 'Ahmed Badaoui Badis, CEO, VISTASY (traduit de l’anglais)' } }
     ]
   },
   background: {

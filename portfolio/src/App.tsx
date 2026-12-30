@@ -127,7 +127,7 @@ export default function App() {
         <SectionHeading number="02" label={t.cases.label} title={t.cases.title}>{t.cases.intro}</SectionHeading>
         <div>{t.cases.items.map((item, index) => <article className="case-row" key={item.company}>
           <div className="case-company"><Icon name={caseIcons[index]}/><h3>{item.company}</h3><p>{item.kind}</p><p>{item.role}<br/>{item.date}</p></div>
-          <div className="case-copy"><h4>{item.title}</h4><Flow steps={item.flow}/><dl><dt>{t.cases.problem}</dt><dd>{item.problem}</dd><dt>{t.cases.built}</dt><dd>{item.built}</dd><dt>{t.cases.result}</dt><dd className="case-result">{item.result}</dd></dl></div>
+          <div className="case-copy"><h4>{item.title}</h4><Flow steps={item.flow}/><dl><dt>{t.cases.problem}</dt><dd>{item.problem}</dd><dt>{t.cases.built}</dt><dd>{item.built}</dd><dt>{t.cases.result}</dt><dd className="case-result">{item.result}</dd></dl>{item.voice && <figure className="case-voice"><blockquote>{item.voice.quote}</blockquote><figcaption>{item.voice.by}</figcaption></figure>}</div>
         </article>)}</div>
       </section>
       <section id="projects" className="page-section wrap"><SectionHeading number="03" label={t.exploring.label} title={t.exploring.title}>{t.exploring.intro}</SectionHeading>
